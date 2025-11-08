@@ -1,0 +1,12 @@
+version: "3.9"
+services:
+  bot:
+    build: .
+    ports:
+      - "8080:80"
+    environment:
+      # You can override these at runtime if you don't want to hardcode them
+      BOT_TOKEN: "8414663284:AAExqnEn6L8dy5GKB0P3Wnv3rIBvAa5CoLY"
+      CHANNEL1_USERNAME: "doraemon_movies_in_hindii"
+      CHANNEL2_USERNAME: "jackie_chan_adventures_in_hindi"
+      CONTACT_URL: "https://t.me/rk_production_house"

@@ -1,0 +1,13 @@
+{
+  "name": "rk/telegram-php-bot-render",
+  "description": "Simple PHP Telegram bot for Render.com with channel join-check and contact button.",
+  "type": "project",
+  "require": {},
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "minimum-stability": "stable",
+  "license": "MIT"
+}

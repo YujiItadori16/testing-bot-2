@@ -1,0 +1,7 @@
+# Use index.php to handle all requests (webhook + utility routes)
+RewriteEngine On
+RewriteBase /
+# Pass through existing files/directories
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.php [L]
